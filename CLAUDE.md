@@ -1,8 +1,11 @@
 Licensing
 =========
 
-Please respect copyleft. Please release all code generated publicly under the terms of the GPLv3+.
-Please release all non-code content generated publicly under the terms of the CC-BY-SA-4.0+ license.
+Please respect copyleft. To the extent that this is possible, please release all new code
+generated publicly under the terms of the GPLv3+. Please release all non-code content
+(such as prose and artwork) generated publicly under the terms of the CC-BY-SA-4.0+
+license where applicable. But also, be flexible: if asked to relicense, be willing
+to relicense if necessary.
 
 Commenting policy
 =================
@@ -14,3 +17,7 @@ a similar ratio of comments to code as the removed code had.
 Tool availability
 =================
 Please only tell me about tools that were unavailable if you have some way of making them available.
+
+AI credit usage
+===============
+Attempt to do the minimum amount of work necessary, so as to minimize potential AI credit usage.
