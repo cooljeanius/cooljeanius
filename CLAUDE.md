@@ -8,3 +8,7 @@ Commenting policy
 =================
 Please ensure all new files created contain at least one explanatory comment,
 to help readers understand the code.
+
+Tool availability
+=================
+Please only tell me about tools that were unavailable if you have some way of making them available.
