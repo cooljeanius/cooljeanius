@@ -13,6 +13,8 @@ Please ensure all new files created contain at least one explanatory comment,
 to help readers understand the code.
 When removing code and then adding new code to replace it, please ensure the new code maintains
 a similar ratio of comments to code as the removed code had.
+Please note that these commenting requirements are *minimums*; additional explanatory comments
+are always appreciated.
 
 Tool availability
 =================
